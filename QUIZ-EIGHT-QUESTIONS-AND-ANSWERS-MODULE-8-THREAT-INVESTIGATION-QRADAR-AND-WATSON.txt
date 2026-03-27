@@ -1,0 +1,48 @@
+Quiz
+Welcome to the questionnaire for Lab 8
+
+
+
+Here you will be able to validate if you gained enough understanding of this topic so you can mark it as completed.
+
+
+
+To start please click on START QUIZ at the bottom left corner of this page
+
+START QUIZ
+
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+
+Question
+01/02
+
+- QRadar SIEM investigations can be enhanced by adding which Watson service?
+
+
+A- Watson Data Science for QRadar
+
+B- Watson Health for QRadar
+
+C- Watson Advisor for QRadar
+
+D- Watson Assistant for QRadar
+
+____________THE CORRECT ANSWER IS (C), CORRECT !!
+
+
+
+
+Question
+02/02
+
+- [True/False] In Watson Advisor investigation, relationships connected by solid lines indicate a successful connection or execution. While relationships connected by dashed lines indicate attempts that were blocked.
+
+A- True
+
+B- False
+
+____________THE CORRECT ANSWER IS (A), CORRECT !!
+
+
+FIRST ATTEMPT FOR BOTH 2 QUESTIONS, WHICH I BRING THE SCORE OF 100%, CONGRATULATIONS MAN !!

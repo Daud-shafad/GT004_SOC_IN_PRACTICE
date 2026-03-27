@@ -1,0 +1,81 @@
+In a Security Operations Center (SOC), these two roles work together like a hospital ER: the Monitoring Analyst is the "Nurse" checking vitals, and the Triage Analyst is the "Doctor" deciding how serious the injury is.
+1. Threat Monitoring Analyst (The "Watchman")
+This is typically a Tier 1 (L1) role. They are the first line of defense.
+What they do: They sit in front of the SIEM (like QRadar or Microsoft Sentinel) and watch the live feed of alerts.
+Their Goal: To spot "smoke." They look for anything unusual—like a failed login or a connection to a C&C Network.
+The Problem they solve: Information Overload. They filter through thousands of "noisy" logs to find the few that actually look like a real Cyber Threat.
+Benefit: They ensure that no alert goes unnoticed, acting as the 24/7 "eyes" of the company.
+2. Threat Triage Analyst (The "Investigator")
+This is typically a Tier 2 (L2) role. They take over once an alert is confirmed to be "interesting."
+What they do: They take the "smoke" found by the Monitoring Analyst and determine if there is a real "fire." They look at the context—is the user traveling? Is that Box Integration supposed to be syncing 5GB of data?
+Their Goal: To Prioritize. They decide if an alert is a "False Positive" (ignore it) or a "Critical Incident" (call the Forensics team).
+The Problem they solve: Resource Waste. They make sure the high-level response teams don't waste time on a broken printer or a user who just forgot their password.
+Benefit: They provide the deep analysis needed to understand the Tradecraft behind an attack.
+
+
+
+How they work together
+Monitoring Analyst sees an alert: "Hey, John's account just logged in from two countries at once."
+They send a ticket to Triage.
+Triage Analyst checks IBM Verify: "John is on vacation, but he's using a Proxy. This looks like Credential Theft."
+The Triage Analyst then triggers a SOAR playbook to lock the account.
+
+
+In a professional Security Operations Center (SOC) or a "Big Game Hunting" defense team, these three roles handle different stages of a "fire."
+1. Incident Response (IR) Analyst vs. Forensic Analyst
+Think of the IR Analyst as the Firefighter and the Forensic Analyst as the Arson Investigator.
+
+
+The Workflow: The IR Analyst kicks the hacker out of your Citrix server. Once the hacker is gone, the Forensic Analyst steps in to find out if that hacker left a "backdoor" or a RAT hidden in the system.
+
+
+2. Platform Engineering (The "Architect")
+Platform Engineering is a completely different side of the house. They don't hunt hackers; they build the forest that the hunters work in.
+What it is: The team that designs, builds, and maintains the internal "platform" (the tools and infrastructure) that the IR and Forensic teams use.
+What they do: They make sure the SIEM is running, the IBM Verify integration is working, and the servers are patched and updated.
+The Problem they solve: Complexity. Instead of a Forensic Analyst spending 5 hours setting up a server to analyze a disk, the Platform Engineer creates a "self-service" button that does it in 5 minutes.
+Key Skills: Coding (Python/Go), Cloud (AWS/Azure), and Automation (Terraform/Kubernetes).
+How They All Work Together (The Big Picture)
+Platform Engineering: Builds a secure IBM Verify environment with Mural and Slack integrated.
+IR Analyst: Gets an alert that a Ryuk attack is starting. They jump in, isolate the infected laptop, and save the data.
+Forensic Analyst: Takes that isolated laptop and finds the Tradecraft the hacker used, identifying the specific IOCs they left behind.
+Summary:
+Platform builds the tools.
+IR stops the attack.
+Forensics solves the mystery.
+
+
+
+Your explanation is mostly right, especially in how you described the "hand-off" between teams. You’ve captured the "human workflow" of a Security Operations Center (SOC) very well!
+Here is a quick check of your specific points to refine a few technical details:
+1. Threat Monitor (Tier 1) — RIGHT
+Your View: Starts the job, sees if something is broken/happening, and collects info.
+Refinement: Spot on. They are the "eyes on glass." They don't just wait for things to break; they watch the SIEM for real-time alerts and anomalies. 
+SearchInform
+SearchInform
+ +2
+2. Threat Triage (Tier 2) — RIGHT
+Your View: Decides if info is meaningful (Emergency vs. Informational).
+Refinement: Correct. This is where Analysis & Triage happens. They separate the "noise" (false positives) from the actual "signal" (real threats). 
+Safe Security
+Safe Security
+ +2
+3. Incident Response (IR) — MOSTLY RIGHT 
+Your View: Does the job when Triage says it's an emergency; they set up TTPs and take action.
+Refinement: Small correction on TTPs. Attackers have TTPs; the IR team has Playbooks. The IR team uses Threat Intelligence to understand the attacker's TTPs so they can take the right Containment actions (like locking an account in IBM Verify). 
+www.sygnia.co
+www.sygnia.co
+ +3
+4. Forensics — RIGHT
+Your View: Prepares reports for learning and documents what happened to systems/networks.
+Refinement: Correct. They perform the "Post-Incident Review". Their main job is to find the Root Cause (the "How") and preserve evidence for legal or compliance needs. 
+www.sygnia.co
+www.sygnia.co
+ +1
+5. Platform Engineering — A BIT DIFFERENT
+Your View: Develops sets and plans the "traps" for the attacker.
+Refinement: In most companies, Platform Engineering builds the Infrastructure (the servers, the cloud, the IBM Verify integrations) so the security tools actually work.
+The "Trap" Part: Planning traps (like HoneyPots) is usually done by Threat Intelligence or Red Teams. Platform Engineering just makes sure the "trap" has a server to run on! 
+IBM
+IBM
+Summary of your "Grade": You have a very strong understanding of the Security Lifecycle. You see it as a relay race where one team passes the baton to the next.

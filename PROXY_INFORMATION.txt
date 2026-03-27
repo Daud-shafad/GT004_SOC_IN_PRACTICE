@@ -1,0 +1,65 @@
+WHAT IS PROXY ?
+
+
+- A proxy server (or simply "proxy") is a computer system that acts as an intermediary or "middleman" between you and the rest of the internet. 
+Instead of your computer connecting directly to a website (like Google or Facebook), you connect to the proxy, and the proxy connects to the website for you. 
+What Does a Proxy Do?
+It performs three main functions depending on how it is used: 
+Privacy & Anonymity (Hides Your Identity)
+Masks your IP Address: The website you visit only sees the proxy's IP address, not yours. This keeps your location and identity private.
+Bypasses Censorship/Geo-blocks: If a video is "not available in your country," you can use a proxy located in a different country to trick the website into thinking you are there.
+Security & Filtering (The "Bouncer")
+Firewall: Companies use proxies to check incoming data for malware or viruses before it reaches their internal network.
+Content Filtering: Offices and schools use proxies to block access to specific sites (e.g., blocking social media or gambling sites on work computers).
+Performance & Speed (Caching)
+Saves Bandwidth: If 50 employees all open the same news website, the proxy downloads it once and shares that copy with everyone, speeding up the connection and saving data. 
+Who Owns Proxy Servers?
+There is no single "owner" of all proxies; they are owned by whoever sets them up. Ownership typically falls into three categories: 
+1. Private Corporations (Your Employer) 
+Who: Companies, schools, or government agencies.
+Why: To control what employees access, secure company data, and monitor network activity. If you are at work, your company owns the proxy you are likely using. 
+2. Commercial Proxy Providers (Service Services)
+Who: Specialized tech companies like Bright Data, Oxylabs, Smartproxy, or VPN providers.
+Why: They own massive networks of servers and sell access to them for a fee. Individuals buy these for privacy, and businesses buy them for tasks like "web scraping" (collecting public data from competitor websites anonymously). 
+3. Hackers (Botnets)
+Who: Cybercriminals.
+Why: They infect thousands of personal computers with malware (like the "RAT attacks" we discussed) to turn them into a proxy network without the owners knowing. They use these stolen connections to launch attacks or hide their own location
+
+
+DOES ANY ONE NORMAL USE THE HACKERS PROXIES OR DOES THE HACKERS DISPLAY THEIR PROXIES AS A NORMAL SERVICE ? OR JUST THEY ARE THE ONES WHO USE THEIR CRIMINAL ACTIVITIES ?, ALSO IN FIREFOX WEB BROWSER PROXY DOES THE FIREFOX OWNS ?, ALSO DOES CHROME HAS A VERSION OF FEATURE LIKE THE ONE IN FIRE FOX ?
+
+
+- This is a complex topic because the line between "legitimate business" and "cybercrime" is very blurry in the proxy world.
+Here is the breakdown of how hacker proxies work, who uses them, and how browsers like Firefox and Chrome handle them. 
+1. Do "Normal" People Use Hacker Proxies?
+Yes, often without knowing it. 
+Hackers rarely call their product "Stolen PC Network." Instead, they re-brand their botnets (armies of infected computers) as "Residential Proxy Services."
+How it happens: A normal user (maybe you) wants to watch Netflix from another country or buy limited-edition sneakers (Nike/Adidas) using a bot. You search for "Cheap Residential Proxies."
+The Trap: You buy a subscription from a "legitimate-looking" website. You think you are renting a server in a data center.
+The Reality: You are actually routing your traffic through the infected laptop of a grandma in Ohio or a school computer in Brazil that the hackers have compromised.
+Who uses them?
+Criminals: For credit card fraud, hacking, and DDoS attacks.
+"Grey" Users: Sneaker resellers, ticket scalpers, and marketing companies doing "web scraping" (collecting data).
+You (Unknowingly): If you buy extremely cheap proxies, you are likely using someone's hacked device. 
+Do hackers sell them as legitimate services?
+Yes. This is a massive industry.
+Hackers infect thousands of devices (using malware like Ngioweb or Glupteba).
+They sell access to these devices to "Proxy Resellers."
+These resellers create a professional-looking website and sell the IPs to the public. 
+2. Firefox Proxy: Does Firefox Own It?
+No.
+When you go to Settings > Network Settings in Firefox and see the "Manual Proxy Configuration" options, those are just empty boxes.
+The Box: Firefox provides the "steering wheel" (the settings), but you must provide the "gas" (the proxy server address).
+Ownership: If you type an IP address in there, Firefox does not own it, see it, or control it. You are connecting to whatever server you typed in (which could be owned by your work, a hacker, or a paid service). 
+The Exception (Mozilla VPN / Private Network):
+Firefox does have a paid subscription service called Mozilla VPN (and a browser extension). In this specific case, you are paying Mozilla, but Mozilla usually rents the actual servers from a partner like Mullvad VPN (a highly respected privacy company), not their own physical servers.
+3. Does Chrome Have a Feature Like Firefox?
+No, not exactly.
+There is a major technical difference between how Chrome and Firefox handle proxies: 
+Firefox (Independent): Firefox can have its own proxy settings. You can set Firefox to use a proxy while the rest of your computer (Spotify, Outlook, Games) uses your normal internet. This is why hackers and privacy geeks love Firefox.
+Google Chrome (System-Dependent): Chrome does not have its own isolated proxy settings. When you click "Change Proxy Settings" in Chrome, it actually opens your Windows/Mac System Settings. If you change the proxy there, it changes it for your entire computer, not just Chrome.
+The "New" Chrome Feature (IP Protection):
+Google is currently testing a feature called "IP Protection" (part of the Privacy Sandbox).
+What it does: It is a "double-hop" proxy built into Chrome to hide your IP address from tracking cookies.
+Who owns it? Google owns the first hop, and a third-party CDN (like Cloudflare or Fastly) owns the second hop.
+Difference: Unlike Firefox, you cannot easily configure this manually to route traffic where you want; it is an automated privacy feature controlled by Google.

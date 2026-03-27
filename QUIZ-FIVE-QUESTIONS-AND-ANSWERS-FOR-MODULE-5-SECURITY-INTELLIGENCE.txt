@@ -1,0 +1,158 @@
+Quiz
+Welcome to the questionnaire for Module 5
+
+
+
+Here you will be able to validate if you gained enough understanding of this topic so you can mark it as completed.
+
+
+
+To start please click on START QUIZ at the bottom left corner of this page
+
+START QUIZ
+
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+Question
+01/08
+
+- Security Intelligence and Artificial intelligence can be used together leveraging analytics to respond in real-time to attacks finding patterns in thousands of concurrent incidents.
+
+A- True
+
+B- False
+
+____________THE CORRECT ANSWER IS (A), CORRECT !!
+
+
+
+
+Question
+02/08
+
+- What are the reasons companies adopt Security Information and Event Management solutions?
+
+
+A- IT security teams have to protect their organizations from cyber attackers but they don’t have to address internal and regulatory compliance requirements, such as ISO 27001, PCI DSS or GDPR. Those are handled by the legal team inside the enterprise.
+
+
+B- IT security teams can find critical incidents relying on a basic log manager or rudimentary spreadsheets to store and search through logs, but they need to adopt SIEM solutions as they are mandatory for compliance. 
+
+
+C- Adopting a SIEM solution automatically stops the attacks on the enterprise and thus removing the need for a security operations team, increasing business profitability, and reducing costs.
+
+
+D- SIEM solutions offer built-in automation and intelligence to keep organizations protected, while simultaneously freeing up time to focus on remediation and recovery.
+
+____________THE CORRECT ANSWER IS (D), CORRECT !!
+
+
+
+Question
+03/08
+
+- What are the security products that the SIEM should be able to integrate in order to respond quickly to changing risks and threats? 
+
+
+A- Threat intelligence feeds
+
+
+B- Vulnerability scanners
+
+
+C- Incident response orchestration tools
+
+
+D- Case management systems
+
+
+E- All of the above
+
+____________THE CORRECT ANSWER IS (E) , CORRECT !!
+
+
+
+
+Question
+04/08
+
+- The simple way to understand SIEM is as an umbrella term used for security software packages from Log Management Systems to Security Log or Event Management to Security Information Management as well as Security Event correlation. 
+
+A- True
+
+B- False
+
+____________THE CORRECT ANSWER IS (A), CORRECT !!
+
+
+
+
+
+Question
+05/08
+
+- SIEM’s fundamental capabilities include:
+
+
+A- Alerts and Notifications and Log Collection
+
+
+B- Security Incident Detection and Threat Response workflow 
+
+
+C- All of the above
+
+
+D- All of the above plus Data Encryption
+
+___________THE CORRECT ANSWER IS (C), CORRECT !!
+
+
+
+
+Question
+06/08
+
+- Risk manager offers a greater context but it cannot eliminate false positives.
+
+A- True
+
+B- False
+
+____________THE CORRECT ANSWER IS (B), CORRECT !! WHICH MEANS RISK MANAGER OFFERS A GREATER CONTEXT BUT IT CAN ELIMINATE FALSE POSITIVES ALSO
+
+
+
+
+Question
+07/08
+
+- QRadar is very good at dealing with hot/real-time data in the order of terabytes transforming billions of incidents into a handful of manageable identified offenses.
+
+A- True
+
+B- False
+
+_____________THE CORRECT ANSWER IS (A), CORRECT !!
+
+
+
+
+Question
+08/08
+
+- Based on the phishing example of Frank Sanchez working for Acme, what is the best way to identify potential phishing attempts? 
+
+
+A- By looking at the logs from the mail server 
+
+B- By the phishing IPs of known people sending phishing campaigns 
+
+C- By looking at the subject line that exists on that phishing email
+
+D- All of the above 
+
+____________THE CORRECT ANSWER IS (D), CORRECT !!
+
+
+FIRST ATTEMPT WITH ALL 8 QUESTIONS RIGHTING OUT OF 8 QUESTIONS AND A SCORE OF 100% WITHOUT ONE THINGS WRONG

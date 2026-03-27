@@ -1,0 +1,175 @@
+Quiz
+Welcome to the questionnaire for Lecture 10
+
+
+
+Here you will be able to validate if you gained enough understanding of this topic so you can mark it as completed.
+
+
+
+To start please click on START QUIZ at the bottom left corner of this page
+
+START QUIZ
+
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+
+Question
+01/09
+
+- Europe's GDPR rules mean cybersecurity breaches need to be reported to regulators within 72 hours of them being discovered.
+
+A- True
+
+B- False
+
+____________THE CORRECT ANSWER IS (A), CORRECT !!
+
+
+
+
+Question
+02/09
+
+- Which of the following best describes how to detect and stop insider threats?
+
+
+A- Use advanced analytics for internal threat detection and response across the enterprise.
+
+B- Provide end-to-end workflow, collaboration, actions and expertise to respond with confidence.
+
+C- Use analyst-driven investigations using big data and threat intelligence to get ahead of threats.
+
+D- All of the above
+
+____________THE CORRECT ANSWER IS (A), CORRECT !!
+
+
+
+
+Question
+03/09
+
+- Which of the following best describes how to orchestrate an incident response?
+
+
+A- Monitor and enforce compliance with regulatory standards and organizational security policies.
+
+B- Use an end-to-end workflow, collaboration, actions and expertise to respond with confidence.
+
+C- Stop breaches with code scanning, sensitive data monitoring, device security, and encryption.
+
+D- All of the above
+
+____________THE CORRECT ANSWER IS (B), CORRECT !!
+
+
+
+
+Question
+04/09
+
+- What are the responsibilities of an L1 Threat Analyst?
+
+
+A- Monitor incoming incidents detected by the organization’s SIEM.
+
+B- Detect and close false positive or erroneous incidents.
+
+C- Final Threat Investigation
+
+D- Options "A" and "B"
+
+E- Options "A" and "C"
+
+____________THE CORRECT ANSWER IS (D), CORRECT !!
+
+
+
+
+
+Question
+05/09
+
+- What are the responsibilities of an L2 Triage Analyst? 
+
+
+A- Triage threats: analyzing incidents passed from Tier 1 analyst 
+
+B- Promote security incidents for response and additional escalation.
+
+C- Determine threat root cause using advanced analytical skills.
+
+D- All of the above
+
+____________THE CORRECT ANSWER IS (D), CORRECT !!
+
+
+
+
+Question
+06/09
+
+- What are the responsibilities of a L3 Analyst? 
+
+
+A- Incident response automation and orchestrating workflows, notifications and reporting.
+
+B- Blocks inbound attack traffic and disables the IDs used in an attack.
+
+C- Threat hunting using threat intelligence, analysis of anomalous log data and results of brainstorming sessions to detect threat actors.
+
+D- Options "A" and "C"
+
+_____________THE CORRECT ANSWER IS (D), CORRECT !!
+
+
+
+
+Question
+07/09
+
+- Tickets are opened by the Managed Security Services and handed over to the L2 – Incident Responder for processing.
+
+A- True
+
+B- False
+
+______________THE CORRECT ANSWER IS (B), CORRECT !!
+
+
+
+
+Question
+08/09
+
+- L2 – Incident Responders assist in creating and updating SIEM Rules by assigning severity ratings based on business impact.
+
+A- True
+
+B- False
+
+_____________THE CORRECT ANSWER IS (A), CORRECT !!
+
+
+
+
+
+Question
+09/09
+
+- L3 – Threat Intelligence / Threat Hunting RED teams proactively research threats and address vulnerabilities to those threats by implementing other forms of intelligence gathering.
+
+A- True
+
+B- False
+
+_____________THE CORRECT ANSWER IS (A), CORRECT !!
+
+
+
+FIRST ATTEMPT I RIGHT 6 QUESTIONS AND I WRONG 3 QUESTIONS, SO I BRING A 67% OUT OF 100%, WITH LESS THAN 80% OF PASSING SCORE AT LEAST !!
+
+
+SECOND ATTEMPT I RIGHT ALL 9 QUESTIONS AND I PASSED WITH A SCORE OF 100%, NO WRONG QUESTIONS, CONGRATULATIONS !!
+
